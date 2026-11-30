@@ -96634,6 +96634,43 @@
         "advP80": 2.0609023221852896,
         "slMinK": 1.5
       }
+    },
+    {
+      "id": "BUSDT_LONG_1796015759375",
+      "ts": 1796015759375,
+      "base": "BUSDT",
+      "instId": "BUSDT",
+      "action": "LONG",
+      "fingerprint": "BUSDT|LONG|LIVE_BITGET_CALIBRATED_120C|-3.72|3.72|6.01|9.73",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 94.1,
+      "entry": 0.09882014998991002,
+      "sl": 0.09514733905069972,
+      "tp1": 0.10249296092912033,
+      "tp2": 0.1047627580895523,
+      "tp3": 0.1084355690287626,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-11-30T05:30:59.375Z",
+      "ai": {
+        "provider": "Gemini",
+        "model": "gemini-3.5-flash-lite",
+        "verdict": "VALID",
+        "score": 92,
+        "confidence": 100,
+        "reasons": [
+          "Backup classifier after local Qwen failure"
+        ],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.3702069185386127,
+        "advMedian": 0.7404138370772254,
+        "advP80": 2.3155023881078876,
+        "slMinK": 1.5
+      }
     }
   ],
   "closed": [
@@ -100832,7 +100869,7 @@
     "avgR": -0.13,
     "selfOptimizationThreshold": 90,
     "personalEdge": {
-      "generatedAt": "2026-11-29T23:31:45.860Z",
+      "generatedAt": "2026-11-30T05:14:57.711Z",
       "overall": {
         "samples": 120,
         "wins": 49,
