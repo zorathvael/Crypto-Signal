@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generatedAt": "2026-11-30T17:52:51.617Z",
+    "generatedAt": "2026-12-01T08:12:30.600Z",
     "source": "Bitget USDT-FUTURES 1m historical candles",
     "sampleLossSL": 71,
     "measuredSLBeforeTP1": 5,
@@ -10,7 +10,7 @@
     "directSLNoPriorRise": 0,
     "directSLNoPriorRisePct": 0,
     "sameCandleAmbiguous": 0,
-    "errors": 23,
+    "errors": 22,
     "entryNotFound": 7
   },
   "results": [
@@ -629,8 +629,18 @@
     },
     {
       "id": "SUI_SHORT_1789489908187",
-      "status": "ERROR",
-      "error": "Bitget HTTP 429"
+      "base": "SUI",
+      "action": "SHORT",
+      "entry": 0.702,
+      "sl": 0.7077274200992857,
+      "tp1": 0.6947650045926071,
+      "entryCandleAt": 1789489920000,
+      "slCandleAt": null,
+      "tp1CandleAt": null,
+      "mfeBeforeSlPct": 0.5413,
+      "slBeforeTp1": false,
+      "directSl": false,
+      "sameCandleAmbiguous": false
     },
     {
       "id": "ZEC_SHORT_1789489908187",
@@ -710,7 +720,7 @@
     {
       "id": "TRUMP_SHORT_1789268597877",
       "status": "ERROR",
-      "error": "Bitget HTTP 429"
+      "error": "Bitget HTTP 400"
     },
     {
       "id": "ALLO_SHORT_1789264585844",
