@@ -100494,6 +100494,76 @@
         "advP80": 2.127997936088038,
         "slMinK": 1.5
       }
+    },
+    {
+      "id": "GWEIUSDT_SHORT_1796525671268",
+      "ts": 1796525671268,
+      "base": "GWEIUSDT",
+      "instId": "GWEIUSDT",
+      "action": "SHORT",
+      "fingerprint": "GWEIUSDT|SHORT|LIVE_BITGET_CALIBRATED_120C|2.54|-2.54|-4.11|-6.65",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 94.3,
+      "entry": 0.008890562513308107,
+      "sl": 0.00911628855106686,
+      "tp1": 0.008664836475549354,
+      "tp2": 0.008525337784214444,
+      "tp3": 0.00829961174645569,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-06T03:09:31.268Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "VALID",
+        "score": 100,
+        "confidence": 100,
+        "reasons": [],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.43655760204902366,
+        "advMedian": 0.8731152040980473,
+        "advP80": 1.6330840740258572,
+        "slMinK": 1.3965264719768335
+      }
+    },
+    {
+      "id": "ZETAUSDT_LONG_1796525671268",
+      "ts": 1796525671268,
+      "base": "ZETAUSDT",
+      "instId": "ZETAUSDT",
+      "action": "LONG",
+      "fingerprint": "ZETAUSDT|LONG|LIVE_BITGET_CALIBRATED_120C|-4.16|4.16|6.73|10.89",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 90.1,
+      "entry": 0.027548583273361543,
+      "sl": 0.026402176910914437,
+      "tp1": 0.02869498963580865,
+      "tp2": 0.02940346876780096,
+      "tp3": 0.030549875130248066,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-06T03:09:31.268Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "VALID",
+        "score": 100,
+        "confidence": 100,
+        "reasons": [],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.8,
+        "advMedian": 1.6772524083530074,
+        "advP80": 3.532536283339654,
+        "slMinK": 1.5
+      }
     }
   ],
   "closed": [
@@ -104692,7 +104762,7 @@
     "avgR": -0.13,
     "selfOptimizationThreshold": 90,
     "personalEdge": {
-      "generatedAt": "2026-12-05T21:12:43.620Z",
+      "generatedAt": "2026-12-06T02:53:42.140Z",
       "overall": {
         "samples": 120,
         "wins": 49,
