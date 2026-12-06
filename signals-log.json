@@ -100564,6 +100564,43 @@
         "advP80": 3.532536283339654,
         "slMinK": 1.5
       }
+    },
+    {
+      "id": "KITEUSDT_SHORT_1796555596839",
+      "ts": 1796555596839,
+      "base": "KITEUSDT",
+      "instId": "KITEUSDT",
+      "action": "SHORT",
+      "fingerprint": "KITEUSDT|SHORT|LIVE_BITGET_CALIBRATED_120C|1.80|-1.80|-2.91|-4.71",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 90.3,
+      "entry": 0.0932854659748564,
+      "sl": 0.09496516294396323,
+      "tp1": 0.09160576900574957,
+      "tp2": 0.09056771627884155,
+      "tp3": 0.08888801930973472,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-06T11:28:16.839Z",
+      "ai": {
+        "provider": "Gemini",
+        "model": "gemini-3.5-flash-lite",
+        "verdict": "VALID",
+        "score": 92,
+        "confidence": 100,
+        "reasons": [
+          "Backup classifier after local Qwen failure"
+        ],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.2684602984981185,
+        "advMedian": 0.536920596996237,
+        "advP80": 1.8272264951905377,
+        "slMinK": 1.5
+      }
     }
   ],
   "closed": [
@@ -104762,7 +104799,7 @@
     "avgR": -0.13,
     "selfOptimizationThreshold": 90,
     "personalEdge": {
-      "generatedAt": "2026-12-06T02:53:42.140Z",
+      "generatedAt": "2026-12-06T11:12:10.512Z",
       "overall": {
         "samples": 120,
         "wins": 49,
