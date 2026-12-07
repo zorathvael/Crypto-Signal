@@ -1,16 +1,16 @@
 {
   "summary": {
-    "generatedAt": "2026-12-07T01:40:18.244Z",
+    "generatedAt": "2026-12-07T10:48:38.468Z",
     "source": "Bitget USDT-FUTURES 1m historical candles",
     "sampleLossSL": 71,
-    "measuredSLBeforeTP1": 5,
-    "slBeforeTp1Pct": 7.04,
-    "priorRiseBeforeSL": 5,
+    "measuredSLBeforeTP1": 4,
+    "slBeforeTp1Pct": 5.63,
+    "priorRiseBeforeSL": 4,
     "priorRiseBeforeSLPct": 100,
     "directSLNoPriorRise": 0,
     "directSLNoPriorRisePct": 0,
     "sameCandleAmbiguous": 0,
-    "errors": 22,
+    "errors": 23,
     "entryNotFound": 7
   },
   "results": [
@@ -155,18 +155,8 @@
     },
     {
       "id": "LINK_LONG_1790564636785",
-      "base": "LINK",
-      "action": "LONG",
-      "entry": 14.107,
-      "sl": 14.050571999999999,
-      "tp1": 14.276283999999999,
-      "entryCandleAt": 1790564640000,
-      "slCandleAt": 1790564880000,
-      "tp1CandleAt": null,
-      "mfeBeforeSlPct": 0.1489,
-      "slBeforeTp1": true,
-      "directSl": false,
-      "sameCandleAmbiguous": false
+      "status": "ERROR",
+      "error": "Bitget HTTP 429"
     },
     {
       "id": "ADA_LONG_1790554234040",
@@ -695,7 +685,7 @@
     {
       "id": "XRP_SHORT_1789308077899",
       "status": "ERROR",
-      "error": "Bitget HTTP 400"
+      "error": "Bitget HTTP 429"
     },
     {
       "id": "ADA_SHORT_1789304391147",
@@ -775,7 +765,7 @@
     {
       "id": "PONS_SHORT_1789185844930",
       "status": "ERROR",
-      "error": "Bitget HTTP 400"
+      "error": "Bitget HTTP 429"
     },
     {
       "id": "RAY_LONG_1789180304858",
