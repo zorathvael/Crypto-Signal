@@ -101700,6 +101700,111 @@
         "advP80": 2.75235451075551,
         "slMinK": 1.5
       }
+    },
+    {
+      "id": "BILLUSDT_LONG_1796729481258",
+      "ts": 1796729481258,
+      "base": "BILLUSDT",
+      "instId": "BILLUSDT",
+      "action": "LONG",
+      "fingerprint": "BILLUSDT|LONG|LIVE_BITGET_CALIBRATED_120C|-2.30|2.30|3.71|6.01",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 93.1,
+      "entry": 0.00390978677819776,
+      "sl": 0.0038200462031243157,
+      "tp1": 0.003999527353271204,
+      "tp2": 0.004054987028666593,
+      "tp3": 0.004144727603740037,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-08T11:46:21.258Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "VALID",
+        "score": 100,
+        "confidence": 100,
+        "reasons": [],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.33904890379384384,
+        "advMedian": 0.6780978075876877,
+        "advP80": 2.2833428880590194,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "LDOUSDT_SHORT_1796729481258",
+      "ts": 1796729481258,
+      "base": "LDOUSDT",
+      "instId": "LDOUSDT",
+      "action": "SHORT",
+      "fingerprint": "LDOUSDT|SHORT|LIVE_BITGET_CALIBRATED_120C|0.79|-0.79|-1.27|-2.06",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 92.3,
+      "entry": 0.1964881320086724,
+      "sl": 0.19803262473183617,
+      "tp1": 0.19494363928550865,
+      "tp2": 0.19398914278259344,
+      "tp3": 0.19244465005942968,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-08T11:46:21.258Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "VALID",
+        "score": 100,
+        "confidence": 100,
+        "reasons": [],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.3258804048271168,
+        "advMedian": 0.6517608096542336,
+        "advP80": 1.7444317838792514,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "ZENUSDT_LONG_1796729481258",
+      "ts": 1796729481258,
+      "base": "ZENUSDT",
+      "instId": "ZENUSDT",
+      "action": "LONG",
+      "fingerprint": "ZENUSDT|LONG|LIVE_BITGET_CALIBRATED_120C|-1.09|1.09|1.76|2.85",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 93.1,
+      "entry": 3.4344011442156024,
+      "sl": 3.3970215060848608,
+      "tp1": 3.471780782346344,
+      "tp2": 3.4948813987111422,
+      "tp3": 3.532261036841884,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-08T11:46:21.258Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "VALID",
+        "score": 100,
+        "confidence": 100,
+        "reasons": [],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.246062081623822,
+        "advMedian": 0.492124163247644,
+        "advP80": 2.1689868193546307,
+        "slMinK": 1.5
+      }
     }
   ],
   "closed": [
@@ -105898,7 +106003,7 @@
     "avgR": -0.13,
     "selfOptimizationThreshold": 90,
     "personalEdge": {
-      "generatedAt": "2026-12-08T00:13:01.491Z",
+      "generatedAt": "2026-12-08T11:30:10.080Z",
       "overall": {
         "samples": 120,
         "wins": 49,
