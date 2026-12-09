@@ -101805,6 +101805,181 @@
         "advP80": 2.1689868193546307,
         "slMinK": 1.5
       }
+    },
+    {
+      "id": "BTCUSDT_LONG_1796801001125",
+      "ts": 1796801001125,
+      "base": "BTCUSDT",
+      "instId": "BTCUSDT",
+      "action": "LONG",
+      "fingerprint": "BTCUSDT|LONG|LIVE_BITGET_CALIBRATED_120C|-1.46|1.46|2.37|3.83",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 92.1,
+      "entry": 48087.7932928956,
+      "sl": 47383.778800235195,
+      "tp1": 48791.807785556004,
+      "tp2": 49226.888742020135,
+      "tp3": 49930.90323468054,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-09T07:38:21.125Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "VALID",
+        "score": 100,
+        "confidence": 100,
+        "reasons": [],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.4281352406110126,
+        "advMedian": 0.8562704812220252,
+        "advP80": 3.843148762015105,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "IDOLUSDT_SHORT_1796801001125",
+      "ts": 1796801001125,
+      "base": "IDOLUSDT",
+      "instId": "IDOLUSDT",
+      "action": "SHORT",
+      "fingerprint": "IDOLUSDT|SHORT|LIVE_BITGET_CALIBRATED_120C|4.07|-4.07|-6.59|-10.66",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 90.3,
+      "entry": 0.022671050576609585,
+      "sl": 0.023593979176998323,
+      "tp1": 0.021748121976220846,
+      "tp2": 0.021177752101180607,
+      "tp3": 0.020254823500791868,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-09T07:38:21.125Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "VALID",
+        "score": 100,
+        "confidence": 100,
+        "reasons": [],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.5591994364480501,
+        "advMedian": 1.1183988728961003,
+        "advP80": 2.9689627878603417,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "MANTRAUSDT_LONG_1796801001125",
+      "ts": 1796801001125,
+      "base": "MANTRAUSDT",
+      "instId": "MANTRAUSDT",
+      "action": "LONG",
+      "fingerprint": "MANTRAUSDT|LONG|LIVE_BITGET_CALIBRATED_120C|-2.50|2.50|4.04|6.54",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 91.1,
+      "entry": 0.0017697623594177055,
+      "sl": 0.0017255568136196593,
+      "tp1": 0.0018139679052157516,
+      "tp2": 0.0018412869325189441,
+      "tp3": 0.0018854924783169903,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-09T07:38:21.125Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "VALID",
+        "score": 100,
+        "confidence": 100,
+        "reasons": [],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.5536699235974807,
+        "advMedian": 1.1073398471949614,
+        "advP80": 4.205816513159222,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "TRBUSDT_LONG_1796801001125",
+      "ts": 1796801001125,
+      "base": "TRBUSDT",
+      "instId": "TRBUSDT",
+      "action": "LONG",
+      "fingerprint": "TRBUSDT|LONG|LIVE_BITGET_CALIBRATED_120C|-1.64|1.64|2.66|4.30",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 91.1,
+      "entry": 12.493826288179346,
+      "sl": 12.28854327295825,
+      "tp1": 12.69910930340044,
+      "tp2": 12.825974206807077,
+      "tp3": 13.031257222028172,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-09T07:38:21.125Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "VALID",
+        "score": 100,
+        "confidence": 100,
+        "reasons": [],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.3037144771775667,
+        "advMedian": 0.6074289543551334,
+        "advP80": 2.0750628447928334,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "TWASXUSDT_SHORT_1796801001125",
+      "ts": 1796801001125,
+      "base": "TWASXUSDT",
+      "instId": "TWASXUSDT",
+      "action": "SHORT",
+      "fingerprint": "TWASXUSDT|SHORT|LIVE_BITGET_CALIBRATED_120C|1.19|-1.19|-1.92|-3.11",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 90.3,
+      "entry": 15.981399211190201,
+      "sl": 16.17144681191907,
+      "tp1": 15.791351610461334,
+      "tp2": 15.673902193210894,
+      "tp3": 15.483854592482027,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-09T07:38:21.125Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "VALID",
+        "score": 100,
+        "confidence": 100,
+        "reasons": [],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.2793974592768268,
+        "advMedian": 0.5587949185536536,
+        "advP80": 1.9718493882884691,
+        "slMinK": 1.5
+      }
     }
   ],
   "closed": [
@@ -106003,7 +106178,7 @@
     "avgR": -0.13,
     "selfOptimizationThreshold": 90,
     "personalEdge": {
-      "generatedAt": "2026-12-08T22:50:19.377Z",
+      "generatedAt": "2026-12-09T07:22:22.960Z",
       "overall": {
         "samples": 120,
         "wins": 49,
