@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generatedAt": "2026-12-09T22:58:29.741Z",
+    "generatedAt": "2026-12-10T11:02:07.341Z",
     "source": "Bitget USDT-FUTURES 1m historical candles",
     "sampleLossSL": 71,
     "measuredSLBeforeTP1": 5,
@@ -695,7 +695,7 @@
     {
       "id": "XRP_SHORT_1789308077899",
       "status": "ERROR",
-      "error": "Bitget HTTP 429"
+      "error": "Bitget HTTP 400"
     },
     {
       "id": "ADA_SHORT_1789304391147",
@@ -735,7 +735,7 @@
     {
       "id": "SOL_LONG_1789227211769",
       "status": "ERROR",
-      "error": "Bitget HTTP 400"
+      "error": "Bitget HTTP 429"
     },
     {
       "id": "BNB_LONG_1789227211769",
@@ -770,7 +770,7 @@
     {
       "id": "SKHY_LONG_1789193213150",
       "status": "ERROR",
-      "error": "Bitget HTTP 429"
+      "error": "Bitget HTTP 400"
     },
     {
       "id": "PONS_SHORT_1789185844930",
