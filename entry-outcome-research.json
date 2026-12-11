@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generatedAt": "2026-12-11T05:01:34.441Z",
+    "generatedAt": "2026-12-11T21:48:46.479Z",
     "source": "Bitget USDT-FUTURES 1m historical candles",
     "sampleLossSL": 71,
     "measuredSLBeforeTP1": 5,
@@ -710,7 +710,7 @@
     {
       "id": "HYPE_SHORT_1789277468934",
       "status": "ERROR",
-      "error": "Bitget HTTP 400"
+      "error": "Bitget HTTP 429"
     },
     {
       "id": "LINK_SHORT_1789249918753",
