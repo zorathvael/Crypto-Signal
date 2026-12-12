@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generatedAt": "2026-12-11T21:48:46.479Z",
+    "generatedAt": "2026-12-12T11:40:10.855Z",
     "source": "Bitget USDT-FUTURES 1m historical candles",
     "sampleLossSL": 71,
     "measuredSLBeforeTP1": 5,
@@ -10,8 +10,8 @@
     "directSLNoPriorRise": 0,
     "directSLNoPriorRisePct": 0,
     "sameCandleAmbiguous": 0,
-    "errors": 22,
-    "entryNotFound": 7
+    "errors": 24,
+    "entryNotFound": 6
   },
   "results": [
     {
@@ -197,22 +197,13 @@
     },
     {
       "id": "PUMP_LONG_1790554234040",
-      "status": "ENTRY_NOT_FOUND"
+      "status": "ERROR",
+      "error": "Bitget HTTP 429"
     },
     {
       "id": "SOON_LONG_1790554234040",
-      "base": "SOON",
-      "action": "LONG",
-      "entry": 0.3294,
-      "sl": 0.32808240000000005,
-      "tp1": 0.3333528,
-      "entryCandleAt": 1790554260000,
-      "slCandleAt": null,
-      "tp1CandleAt": null,
-      "mfeBeforeSlPct": 1.0929,
-      "slBeforeTp1": false,
-      "directSl": false,
-      "sameCandleAmbiguous": false
+      "status": "ERROR",
+      "error": "Bitget HTTP 429"
     },
     {
       "id": "NEAR_LONG_1790495511887",
@@ -710,7 +701,7 @@
     {
       "id": "HYPE_SHORT_1789277468934",
       "status": "ERROR",
-      "error": "Bitget HTTP 429"
+      "error": "Bitget HTTP 400"
     },
     {
       "id": "LINK_SHORT_1789249918753",
@@ -770,12 +761,12 @@
     {
       "id": "SKHY_LONG_1789193213150",
       "status": "ERROR",
-      "error": "Bitget HTTP 400"
+      "error": "Bitget HTTP 429"
     },
     {
       "id": "PONS_SHORT_1789185844930",
       "status": "ERROR",
-      "error": "Bitget HTTP 400"
+      "error": "Bitget HTTP 429"
     },
     {
       "id": "RAY_LONG_1789180304858",
