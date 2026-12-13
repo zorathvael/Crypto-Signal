@@ -103141,6 +103141,76 @@
         "advP80": 2.7697452753148872,
         "slMinK": 1.5
       }
+    },
+    {
+      "id": "ETHFIUSDT_LONG_1797132983521",
+      "ts": 1797132983521,
+      "base": "ETHFIUSDT",
+      "instId": "ETHFIUSDT",
+      "action": "LONG",
+      "fingerprint": "ETHFIUSDT|LONG|LIVE_BITGET_CALIBRATED_120C|-1.24|1.24|2.01|3.25",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 98.1,
+      "entry": 0.3560272114999331,
+      "sl": 0.35160528490250986,
+      "tp1": 0.36044913809735635,
+      "tp2": 0.3631818887345639,
+      "tp3": 0.36760381533198716,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-13T03:51:23.521Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "VALID",
+        "score": 100,
+        "confidence": 100,
+        "reasons": [],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.6661297819484722,
+        "advMedian": 1.3322595638969443,
+        "advP80": 2.917390078997286,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "MUBARAKUSDT_LONG_1797132983521",
+      "ts": 1797132983521,
+      "base": "MUBARAKUSDT",
+      "instId": "MUBARAKUSDT",
+      "action": "LONG",
+      "fingerprint": "MUBARAKUSDT|LONG|LIVE_BITGET_CALIBRATED_120C|-1.53|1.53|2.48|4.00",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 94.1,
+      "entry": 0.027102401981950172,
+      "sl": 0.02668779527286592,
+      "tp1": 0.027517008691034423,
+      "tp2": 0.02777323563724849,
+      "tp3": 0.02818784234633274,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-13T03:51:23.521Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "VALID",
+        "score": 100,
+        "confidence": 100,
+        "reasons": [],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.4225595781761718,
+        "advMedian": 0.8451191563523436,
+        "advP80": 2.3868532473071693,
+        "slMinK": 1.5
+      }
     }
   ],
   "closed": [
@@ -107339,7 +107409,7 @@
     "avgR": -0.13,
     "selfOptimizationThreshold": 90,
     "personalEdge": {
-      "generatedAt": "2026-12-12T11:38:42.799Z",
+      "generatedAt": "2026-12-13T03:35:14.623Z",
       "overall": {
         "samples": 120,
         "wins": 49,
