@@ -109550,6 +109550,228 @@
         "advP80": 1.8967203208119057,
         "slMinK": 1.5
       }
+    },
+    {
+      "id": "AKEUSDT_LONG_1797703238033",
+      "ts": 1797703238033,
+      "base": "AKEUSDT",
+      "instId": "AKEUSDT",
+      "action": "LONG",
+      "fingerprint": "AKEUSDT|LONG|LIVE_BITGET_CALIBRATED_120C|-4.44|4.44|7.18|11.62",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 91.1,
+      "entry": 0.0005861332623066433,
+      "sl": 0.000560114536851656,
+      "tp1": 0.0006121519877616305,
+      "tp2": 0.0006282315600928127,
+      "tp3": 0.0006542502855477999,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-19T18:15:38.033Z",
+      "ai": {
+        "provider": "Gemini",
+        "model": "gemini-3.5-flash-lite",
+        "verdict": "VALID",
+        "score": 92,
+        "confidence": 100,
+        "reasons": [
+          "Backup classifier after local Qwen failure"
+        ],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.35872146784670594,
+        "advMedian": 0.7174429356934119,
+        "advP80": 2.4801265327731317,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "BANKUSDT_LONG_1797703238033",
+      "ts": 1797703238033,
+      "base": "BANKUSDT",
+      "instId": "BANKUSDT",
+      "action": "LONG",
+      "fingerprint": "BANKUSDT|LONG|LIVE_BITGET_CALIBRATED_120C|-1.83|1.83|2.95|4.78",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 94.1,
+      "entry": 0.012085586201808256,
+      "sl": 0.011864881126958831,
+      "tp1": 0.012306291276657682,
+      "tp2": 0.012442687012914627,
+      "tp3": 0.012663392087764052,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-19T18:15:38.033Z",
+      "ai": {
+        "provider": "Gemini",
+        "model": "gemini-3.5-flash-lite",
+        "verdict": "VALID",
+        "score": 92,
+        "confidence": 100,
+        "reasons": [
+          "Backup classifier after local Qwen failure"
+        ],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.4024719252336627,
+        "advMedian": 0.8049438504673254,
+        "advP80": 2.097455961081203,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "BASEDUSDT_LONG_1797703238033",
+      "ts": 1797703238033,
+      "base": "BASEDUSDT",
+      "instId": "BASEDUSDT",
+      "action": "LONG",
+      "fingerprint": "BASEDUSDT|LONG|LIVE_BITGET_CALIBRATED_120C|-2.56|2.56|4.14|6.69",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 94.1,
+      "entry": 0.0583317317612793,
+      "sl": 0.0568402955073159,
+      "tp1": 0.059823168015242706,
+      "tp2": 0.06074487562019209,
+      "tp3": 0.062236311874155494,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-19T18:15:38.033Z",
+      "ai": {
+        "provider": "Gemini",
+        "model": "gemini-3.5-flash-lite",
+        "verdict": "VALID",
+        "score": 92,
+        "confidence": 100,
+        "reasons": [
+          "Backup classifier after local Qwen failure"
+        ],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.3999745050156496,
+        "advMedian": 0.7999490100312991,
+        "advP80": 1.914792142609418,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "EDGEUSDT_LONG_1797703238033",
+      "ts": 1797703238033,
+      "base": "EDGEUSDT",
+      "instId": "EDGEUSDT",
+      "action": "LONG",
+      "fingerprint": "EDGEUSDT|LONG|LIVE_BITGET_CALIBRATED_120C|-2.90|2.90|4.70|7.60",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 92.1,
+      "entry": 0.20168391218743,
+      "sl": 0.1958284767310297,
+      "tp1": 0.2075393476438303,
+      "tp2": 0.2111580067558857,
+      "tp3": 0.217013442212286,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-19T18:15:38.033Z",
+      "ai": {
+        "provider": "Gemini",
+        "model": "gemini-3.5-flash-lite",
+        "verdict": "VALID",
+        "score": 92,
+        "confidence": 100,
+        "reasons": [
+          "Backup classifier after local Qwen failure"
+        ],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.31290168575546357,
+        "advMedian": 0.6258033715109271,
+        "advP80": 1.9369088171696403,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "ELSAUSDT_SHORT_1797703238033",
+      "ts": 1797703238033,
+      "base": "ELSAUSDT",
+      "instId": "ELSAUSDT",
+      "action": "SHORT",
+      "fingerprint": "ELSAUSDT|SHORT|LIVE_BITGET_CALIBRATED_120C|1.91|-1.91|-3.09|-5.00",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 91.3,
+      "entry": 0.10455657779586916,
+      "sl": 0.10655370003857888,
+      "tp1": 0.10255945555315944,
+      "tp2": 0.10132523400716484,
+      "tp3": 0.09932811176445512,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-19T18:15:38.033Z",
+      "ai": {
+        "provider": "Gemini",
+        "model": "gemini-3.5-flash-lite",
+        "verdict": "VALID",
+        "score": 92,
+        "confidence": 100,
+        "reasons": [
+          "Backup classifier after local Qwen failure"
+        ],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.519160961220077,
+        "advMedian": 1.038321922440154,
+        "advP80": 2.691599709052268,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "NAORISUSDT_SHORT_1797703238033",
+      "ts": 1797703238033,
+      "base": "NAORISUSDT",
+      "instId": "NAORISUSDT",
+      "action": "SHORT",
+      "fingerprint": "NAORISUSDT|SHORT|LIVE_BITGET_CALIBRATED_120C|1.93|-1.93|-3.12|-5.04",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 91.3,
+      "entry": 0.017394164937087786,
+      "sl": 0.017729110489503045,
+      "tp1": 0.017059219384672527,
+      "tp2": 0.016852223033279896,
+      "tp3": 0.016517277480864637,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-19T18:15:38.033Z",
+      "ai": {
+        "provider": "Gemini",
+        "model": "gemini-3.5-flash-lite",
+        "verdict": "VALID",
+        "score": 92,
+        "confidence": 100,
+        "reasons": [
+          "Backup classifier after local Qwen failure"
+        ],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.5025589172979484,
+        "advMedian": 1.0051178345958969,
+        "advP80": 2.1661771547219497,
+        "slMinK": 1.5
+      }
     }
   ],
   "closed": [
@@ -113748,7 +113970,7 @@
     "avgR": -0.13,
     "selfOptimizationThreshold": 90,
     "personalEdge": {
-      "generatedAt": "2026-12-19T13:43:50.196Z",
+      "generatedAt": "2026-12-19T17:59:18.035Z",
       "overall": {
         "samples": 120,
         "wins": 49,
