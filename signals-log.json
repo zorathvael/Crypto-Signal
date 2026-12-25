@@ -119437,6 +119437,80 @@
         "advP80": 1.7840451431006634,
         "slMinK": 1.5
       }
+    },
+    {
+      "id": "FOGOUSDT_LONG_1798235224880",
+      "ts": 1798235224880,
+      "base": "FOGOUSDT",
+      "instId": "FOGOUSDT",
+      "action": "LONG",
+      "fingerprint": "FOGOUSDT|LONG|LIVE_BITGET_CALIBRATED_120C|-2.75|2.75|4.45|7.20",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 95.1,
+      "entry": 0.0013607207503991221,
+      "sl": 0.0013232911855497037,
+      "tp1": 0.0013981503152485405,
+      "tp2": 0.001421281786325481,
+      "tp3": 0.0014587113511748994,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-25T22:02:04.880Z",
+      "ai": {
+        "provider": "Gemini",
+        "model": "gemini-3.5-flash-lite",
+        "verdict": "VALID",
+        "score": 92,
+        "confidence": 100,
+        "reasons": [
+          "Backup classifier after local Qwen failure"
+        ],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.4423909085871533,
+        "advMedian": 0.8847818171743066,
+        "advP80": 1.9332093936964296,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "XMRUSDT_LONG_1798235224880",
+      "ts": 1798235224880,
+      "base": "XMRUSDT",
+      "instId": "XMRUSDT",
+      "action": "LONG",
+      "fingerprint": "XMRUSDT|LONG|LIVE_BITGET_CALIBRATED_120C|-2.26|2.26|3.65|5.91",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 94.1,
+      "entry": 403.9836007287566,
+      "sl": 394.86399882927026,
+      "tp1": 413.1032026282429,
+      "tp2": 418.7391166021255,
+      "tp3": 427.8587185016118,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-25T22:02:04.880Z",
+      "ai": {
+        "provider": "Gemini",
+        "model": "gemini-3.5-flash-lite",
+        "verdict": "VALID",
+        "score": 92,
+        "confidence": 100,
+        "reasons": [
+          "Backup classifier after local Qwen failure"
+        ],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.3851920929448343,
+        "advMedian": 0.7703841858896686,
+        "advP80": 2.576152616570387,
+        "slMinK": 1.5
+      }
     }
   ],
   "closed": [
@@ -123635,7 +123709,7 @@
     "avgR": -0.13,
     "selfOptimizationThreshold": 90,
     "personalEdge": {
-      "generatedAt": "2026-12-25T16:07:50.596Z",
+      "generatedAt": "2026-12-25T21:46:14.120Z",
       "overall": {
         "samples": 120,
         "wins": 49,
