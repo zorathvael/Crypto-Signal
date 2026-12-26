@@ -120509,6 +120509,76 @@
         "advP80": 2.1821574909374757,
         "slMinK": 1.5
       }
+    },
+    {
+      "id": "APEUSDT_SHORT_1798314631655",
+      "ts": 1798314631655,
+      "base": "APEUSDT",
+      "instId": "APEUSDT",
+      "action": "SHORT",
+      "fingerprint": "APEUSDT|SHORT|LIVE_BITGET_CALIBRATED_120C|0.96|-0.96|-1.55|-2.50",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 93.3,
+      "entry": 0.04870100581716791,
+      "sl": 0.04916624138899821,
+      "tp1": 0.04823577024533761,
+      "tp2": 0.047948254661946486,
+      "tp3": 0.04748301909011619,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-26T20:05:31.655Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "VALID",
+        "score": 100,
+        "confidence": 100,
+        "reasons": [],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.43421364695112924,
+        "advMedian": 0.8684272939022585,
+        "advP80": 2.619244257374176,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "JASMYUSDT_SHORT_1798314631655",
+      "ts": 1798314631655,
+      "base": "JASMYUSDT",
+      "instId": "JASMYUSDT",
+      "action": "SHORT",
+      "fingerprint": "JASMYUSDT|SHORT|LIVE_BITGET_CALIBRATED_120C|0.51|-0.51|-0.83|-1.34",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 91.3,
+      "entry": 0.0026619962827250606,
+      "sl": 0.0026755798267989947,
+      "tp1": 0.0026484127386511265,
+      "tp2": 0.0026400181084134354,
+      "tp3": 0.0026264345643395013,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-26T20:05:31.655Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "VALID",
+        "score": 100,
+        "confidence": 100,
+        "reasons": [],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.5884005975625995,
+        "advMedian": 1.176801195125199,
+        "advP80": 3.056726221798297,
+        "slMinK": 1.5
+      }
     }
   ],
   "closed": [
@@ -124707,7 +124777,7 @@
     "avgR": -0.13,
     "selfOptimizationThreshold": 90,
     "personalEdge": {
-      "generatedAt": "2026-12-26T15:25:29.782Z",
+      "generatedAt": "2026-12-26T19:49:38.871Z",
       "overall": {
         "samples": 120,
         "wins": 49,
