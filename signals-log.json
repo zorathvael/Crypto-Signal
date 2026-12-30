@@ -125982,6 +125982,581 @@
         "advP80": 1.2940106804627836,
         "slMinK": 1.2645052305304436
       }
+    },
+    {
+      "id": "AIOUSDT_LONG_1798620691963",
+      "ts": 1798620691963,
+      "base": "AIOUSDT",
+      "instId": "AIOUSDT",
+      "action": "LONG",
+      "fingerprint": "AIOUSDT|LONG|LIVE_BITGET_CALIBRATED_120C|-10.93|10.93|17.68|28.61",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 97.1,
+      "entry": 0.028833487114907862,
+      "sl": 0.025683005373572414,
+      "tp1": 0.031983968856243314,
+      "tp2": 0.033930966572388616,
+      "tp3": 0.037081448313724064,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-30T09:06:31.963Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "UNAVAILABLE",
+        "score": 0,
+        "confidence": 0,
+        "reasons": [
+          "Unexpected non-whitespace character after JSON at position 67 (line 1 column 68)",
+          "Gemini fallback: Gemini HTTP 503"
+        ],
+        "riskFlags": [
+          "AI_UNAVAILABLE"
+        ]
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.380071067802346,
+        "advMedian": 0.760142135604692,
+        "advP80": 2.010788037432011,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "ASTSUSDT_SHORT_1798620691963",
+      "ts": 1798620691963,
+      "base": "ASTSUSDT",
+      "instId": "ASTSUSDT",
+      "action": "SHORT",
+      "fingerprint": "ASTSUSDT|SHORT|LIVE_BITGET_CALIBRATED_120C|0.77|-0.77|-1.24|-2.01",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 91.3,
+      "entry": 26.421670934625105,
+      "sl": 26.624715013299575,
+      "tp1": 26.218626855950635,
+      "tp2": 26.093145615329814,
+      "tp3": 25.890101536655344,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-30T09:06:31.963Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "UNAVAILABLE",
+        "score": 0,
+        "confidence": 0,
+        "reasons": [
+          "Unexpected non-whitespace character after JSON at position 67 (line 1 column 68)",
+          "Gemini fallback: Gemini HTTP 503"
+        ],
+        "riskFlags": [
+          "AI_UNAVAILABLE"
+        ]
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.3119611744588822,
+        "advMedian": 0.6239223489177644,
+        "advP80": 2.455173465776863,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "CTUSDT_SHORT_1798620691963",
+      "ts": 1798620691963,
+      "base": "CTUSDT",
+      "instId": "CTUSDT",
+      "action": "SHORT",
+      "fingerprint": "CTUSDT|SHORT|LIVE_BITGET_CALIBRATED_120C|1.26|-1.26|-2.04|-3.30",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 91.3,
+      "entry": 0.1531043317843759,
+      "sl": 0.15503472539777496,
+      "tp1": 0.15117393817097685,
+      "tp2": 0.14998095491789623,
+      "tp3": 0.14805056130449717,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-30T09:06:31.963Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "UNAVAILABLE",
+        "score": 0,
+        "confidence": 0,
+        "reasons": [
+          "Unexpected non-whitespace character after JSON at position 67 (line 1 column 68)",
+          "Gemini fallback: Gemini HTTP 503"
+        ],
+        "riskFlags": [
+          "AI_UNAVAILABLE"
+        ]
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.4914353021928267,
+        "advMedian": 0.9828706043856534,
+        "advP80": 2.5323472965313583,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "DOTUSDT_LONG_1798620691963",
+      "ts": 1798620691963,
+      "base": "DOTUSDT",
+      "instId": "DOTUSDT",
+      "action": "LONG",
+      "fingerprint": "DOTUSDT|LONG|LIVE_BITGET_CALIBRATED_120C|-1.19|1.19|1.93|3.12",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 92.1,
+      "entry": 0.5336961616723561,
+      "sl": 0.5273410800453687,
+      "tp1": 0.5400512432993435,
+      "tp2": 0.5439786837448217,
+      "tp3": 0.5503337653718091,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-30T09:06:31.963Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "VALID",
+        "score": 100,
+        "confidence": 100,
+        "reasons": [],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.7250381546195933,
+        "advMedian": 1.4500763092391866,
+        "advP80": 4.0263449884261755,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "FARTCOINUSDT_LONG_1798620691963",
+      "ts": 1798620691963,
+      "base": "FARTCOINUSDT",
+      "instId": "FARTCOINUSDT",
+      "action": "LONG",
+      "fingerprint": "FARTCOINUSDT|LONG|LIVE_BITGET_CALIBRATED_120C|-1.49|1.49|2.41|3.90",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 94.1,
+      "entry": 0.06759967193789308,
+      "sl": 0.06659280599480567,
+      "tp1": 0.06860653788098049,
+      "tp2": 0.06922878103380851,
+      "tp3": 0.07023564697689592,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-30T09:06:31.963Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "UNAVAILABLE",
+        "score": 0,
+        "confidence": 0,
+        "reasons": [
+          "Unexpected non-whitespace character after JSON at position 67 (line 1 column 68)",
+          "Gemini fallback: Gemini HTTP 503"
+        ],
+        "riskFlags": [
+          "AI_UNAVAILABLE"
+        ]
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.6760146461272587,
+        "advMedian": 1.3520292922545174,
+        "advP80": 3.2868140774618704,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "GENIUSUSDT_LONG_1798620691963",
+      "ts": 1798620691963,
+      "base": "GENIUSUSDT",
+      "instId": "GENIUSUSDT",
+      "action": "LONG",
+      "fingerprint": "GENIUSUSDT|LONG|LIVE_BITGET_CALIBRATED_120C|-5.38|5.38|8.70|14.08",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 96.1,
+      "entry": 0.21666758663400498,
+      "sl": 0.20501276455211437,
+      "tp1": 0.2283224087158956,
+      "tp2": 0.235525088762504,
+      "tp3": 0.2471799108443946,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-30T09:06:31.963Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "UNAVAILABLE",
+        "score": 0,
+        "confidence": 0,
+        "reasons": [
+          "Unexpected non-whitespace character after JSON at position 67 (line 1 column 68)",
+          "Gemini fallback: Gemini HTTP 503"
+        ],
+        "riskFlags": [
+          "AI_UNAVAILABLE"
+        ]
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.5838636303649299,
+        "advMedian": 1.1677272607298599,
+        "advP80": 4.2130388561943315,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "JCTUSDT_SHORT_1798620691963",
+      "ts": 1798620691963,
+      "base": "JCTUSDT",
+      "instId": "JCTUSDT",
+      "action": "SHORT",
+      "fingerprint": "JCTUSDT|SHORT|LIVE_BITGET_CALIBRATED_120C|1.36|-1.36|-2.19|-3.55",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 92.3,
+      "entry": 0.0007325047493461564,
+      "sl": 0.0007424403486925722,
+      "tp1": 0.0007225691499997407,
+      "tp2": 0.0007164289496036557,
+      "tp3": 0.0007064933502572399,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-30T09:06:31.963Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "UNAVAILABLE",
+        "score": 0,
+        "confidence": 0,
+        "reasons": [
+          "Unexpected non-whitespace character after JSON at position 67 (line 1 column 68)",
+          "Gemini fallback: Gemini HTTP 503"
+        ],
+        "riskFlags": [
+          "AI_UNAVAILABLE"
+        ]
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.22717542651807035,
+        "advMedian": 0.4543508530361407,
+        "advP80": 2.3180102806275187,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "KGENUSDT_LONG_1798620691963",
+      "ts": 1798620691963,
+      "base": "KGENUSDT",
+      "instId": "KGENUSDT",
+      "action": "LONG",
+      "fingerprint": "KGENUSDT|LONG|LIVE_BITGET_CALIBRATED_120C|-5.53|5.53|8.95|14.48",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 92.1,
+      "entry": 0.06768409498865904,
+      "sl": 0.06393995294848225,
+      "tp1": 0.07142823702883584,
+      "tp2": 0.07374211680966511,
+      "tp3": 0.0774862588498419,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-30T09:06:31.963Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "VALID",
+        "score": 100,
+        "confidence": 100,
+        "reasons": [],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.2809215065548808,
+        "advMedian": 0.5618430131097616,
+        "advP80": 2.1271202852129076,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "LDOUSDT_LONG_1798620691963",
+      "ts": 1798620691963,
+      "base": "LDOUSDT",
+      "instId": "LDOUSDT",
+      "action": "LONG",
+      "fingerprint": "LDOUSDT|LONG|LIVE_BITGET_CALIBRATED_120C|-1.85|1.85|3.00|4.85",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 96.1,
+      "entry": 0.22385291312406388,
+      "sl": 0.2197078797068663,
+      "tp1": 0.22799794654126146,
+      "tp2": 0.23055957719308956,
+      "tp3": 0.23470461061028713,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-30T09:06:31.963Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "UNAVAILABLE",
+        "score": 0,
+        "confidence": 0,
+        "reasons": [
+          "Unexpected non-whitespace character after JSON at position 67 (line 1 column 68)",
+          "Gemini fallback: Gemini HTTP 503"
+        ],
+        "riskFlags": [
+          "AI_UNAVAILABLE"
+        ]
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.6982268803586522,
+        "advMedian": 1.3964537607173044,
+        "advP80": 2.8351960358527166,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "METUSDT_LONG_1798620691963",
+      "ts": 1798620691963,
+      "base": "METUSDT",
+      "instId": "METUSDT",
+      "action": "LONG",
+      "fingerprint": "METUSDT|LONG|LIVE_BITGET_CALIBRATED_120C|-1.57|1.57|2.54|4.11",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 93.1,
+      "entry": 0.16256235808084027,
+      "sl": 0.16001021760262418,
+      "tp1": 0.16511449855905636,
+      "tp2": 0.1666917213745939,
+      "tp3": 0.16924386185280998,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-30T09:06:31.963Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "VALID",
+        "score": 100,
+        "confidence": 100,
+        "reasons": [],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.5780574584008377,
+        "advMedian": 1.1561149168016753,
+        "advP80": 2.9171357125919557,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "PEOPLEUSDT_LONG_1798620691963",
+      "ts": 1798620691963,
+      "base": "PEOPLEUSDT",
+      "instId": "PEOPLEUSDT",
+      "action": "LONG",
+      "fingerprint": "PEOPLEUSDT|LONG|LIVE_BITGET_CALIBRATED_120C|-1.36|1.36|2.20|3.57",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 95.1,
+      "entry": 0.004199121346384633,
+      "sl": 0.004141924712346216,
+      "tp1": 0.00425631798042305,
+      "tp2": 0.004291665500258792,
+      "tp3": 0.004348862134297209,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-30T09:06:31.963Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "UNAVAILABLE",
+        "score": 0,
+        "confidence": 0,
+        "reasons": [
+          "Unexpected non-whitespace character after JSON at position 67 (line 1 column 68)",
+          "Gemini fallback: Gemini HTTP 503"
+        ],
+        "riskFlags": [
+          "AI_UNAVAILABLE"
+        ]
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.8,
+        "advMedian": 1.7781463222385612,
+        "advP80": 3.6371774042231046,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "RUNEUSDT_LONG_1798620691963",
+      "ts": 1798620691963,
+      "base": "RUNEUSDT",
+      "instId": "RUNEUSDT",
+      "action": "LONG",
+      "fingerprint": "RUNEUSDT|LONG|LIVE_BITGET_CALIBRATED_120C|-1.13|1.13|1.82|2.95",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 93.1,
+      "entry": 0.4948261598419156,
+      "sl": 0.48925541344248485,
+      "tp1": 0.5003969062413463,
+      "tp2": 0.5038396275161945,
+      "tp3": 0.5094103739156253,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-30T09:06:31.963Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "VALID",
+        "score": 100,
+        "confidence": 100,
+        "reasons": [],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.5650374456985783,
+        "advMedian": 1.1300748913971566,
+        "advP80": 2.8800063585577798,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "SOLUSDT_LONG_1798620691963",
+      "ts": 1798620691963,
+      "base": "SOLUSDT",
+      "instId": "SOLUSDT",
+      "action": "LONG",
+      "fingerprint": "SOLUSDT|LONG|LIVE_BITGET_CALIBRATED_120C|-1.19|1.19|1.92|3.10",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 95.1,
+      "entry": 60.40928926936434,
+      "sl": 59.693004434313714,
+      "tp1": 61.12557410441497,
+      "tp2": 61.56823813247626,
+      "tp3": 62.28452296752689,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-30T09:06:31.963Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "UNAVAILABLE",
+        "score": 0,
+        "confidence": 0,
+        "reasons": [
+          "Unexpected non-whitespace character after JSON at position 67 (line 1 column 68)",
+          "Gemini fallback: Gemini HTTP 503"
+        ],
+        "riskFlags": [
+          "AI_UNAVAILABLE"
+        ]
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.6023043350356776,
+        "advMedian": 1.2046086700713552,
+        "advP80": 3.099007938494521,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "SPKUSDT_LONG_1798620691963",
+      "ts": 1798620691963,
+      "base": "SPKUSDT",
+      "instId": "SPKUSDT",
+      "action": "LONG",
+      "fingerprint": "SPKUSDT|LONG|LIVE_BITGET_CALIBRATED_120C|-1.73|1.73|2.79|4.52",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 95.1,
+      "entry": 0.015472734518343337,
+      "sl": 0.015205701701155441,
+      "tp1": 0.015739767335531233,
+      "tp2": 0.015904793616553354,
+      "tp3": 0.016171826433741248,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-30T09:06:31.963Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "UNAVAILABLE",
+        "score": 0,
+        "confidence": 0,
+        "reasons": [
+          "Unexpected non-whitespace character after JSON at position 67 (line 1 column 68)",
+          "Gemini fallback: Gemini HTTP 503"
+        ],
+        "riskFlags": [
+          "AI_UNAVAILABLE"
+        ]
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.5786965247967646,
+        "advMedian": 1.1573930495935292,
+        "advP80": 2.783320046800229,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "XPDUSDT_SHORT_1798620691963",
+      "ts": 1798620691963,
+      "base": "XPDUSDT",
+      "instId": "XPDUSDT",
+      "action": "SHORT",
+      "fingerprint": "XPDUSDT|SHORT|LIVE_BITGET_CALIBRATED_120C|0.94|-0.94|-1.51|-2.45",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 90.3,
+      "entry": 917.1788894293588,
+      "sl": 925.7595357049761,
+      "tp1": 908.5982431537416,
+      "tp2": 903.2954037554101,
+      "tp3": 894.7147574797929,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-30T09:06:31.963Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "VALID",
+        "score": 100,
+        "confidence": 100,
+        "reasons": [],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.45223679086299706,
+        "advMedian": 0.9044735817259941,
+        "advP80": 5.351767085593907,
+        "slMinK": 1.5
+      }
     }
   ],
   "closed": [
@@ -130180,7 +130755,7 @@
     "avgR": -0.13,
     "selfOptimizationThreshold": 90,
     "personalEdge": {
-      "generatedAt": "2026-12-30T01:01:07.217Z",
+      "generatedAt": "2026-12-30T08:50:07.074Z",
       "overall": {
         "samples": 120,
         "wins": 49,
