@@ -125912,6 +125912,76 @@
         "advP80": 3.2407926604641806,
         "slMinK": 1.5
       }
+    },
+    {
+      "id": "COPPERUSDT_SHORT_1798592522155",
+      "ts": 1798592522155,
+      "base": "COPPERUSDT",
+      "instId": "COPPERUSDT",
+      "action": "SHORT",
+      "fingerprint": "COPPERUSDT|SHORT|LIVE_BITGET_CALIBRATED_120C|0.28|-0.28|-0.46|-0.75",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 94.3,
+      "entry": 5.437628948083184,
+      "sl": 5.453125007442282,
+      "tp1": 5.422132888724085,
+      "tp2": 5.412556324040162,
+      "tp3": 5.3970602646810635,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-30T01:17:02.155Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "VALID",
+        "score": 100,
+        "confidence": 100,
+        "reasons": [],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.6416742408086848,
+        "advMedian": 1.2833484816173697,
+        "advP80": 2.9244268256554795,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "ZHIPUHKDUSDT_SHORT_1798592522155",
+      "ts": 1798592522155,
+      "base": "ZHIPUHKDUSDT",
+      "instId": "ZHIPUHKDUSDT",
+      "action": "SHORT",
+      "fingerprint": "ZHIPUHKDUSDT|SHORT|LIVE_BITGET_CALIBRATED_120C|1.06|-1.06|-1.72|-2.78",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 90.3,
+      "entry": 394.94127533700924,
+      "sl": 399.1352963256274,
+      "tp1": 390.7472543483911,
+      "tp2": 388.15534937742507,
+      "tp3": 383.9613283888069,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-30T01:17:02.155Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "VALID",
+        "score": 100,
+        "confidence": 100,
+        "reasons": [],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.22950544993233987,
+        "advMedian": 0.45901089986467974,
+        "advP80": 1.2940106804627836,
+        "slMinK": 1.2645052305304436
+      }
     }
   ],
   "closed": [
@@ -130110,7 +130180,7 @@
     "avgR": -0.13,
     "selfOptimizationThreshold": 90,
     "personalEdge": {
-      "generatedAt": "2026-12-29T19:25:32.916Z",
+      "generatedAt": "2026-12-30T01:01:07.217Z",
       "overall": {
         "samples": 120,
         "wins": 49,
