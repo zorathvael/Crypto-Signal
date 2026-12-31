@@ -127339,6 +127339,146 @@
         "advP80": 2.2725693612135274,
         "slMinK": 1.5
       }
+    },
+    {
+      "id": "ALLOUSDT_SHORT_1798687039679",
+      "ts": 1798687039679,
+      "base": "ALLOUSDT",
+      "instId": "ALLOUSDT",
+      "action": "SHORT",
+      "fingerprint": "ALLOUSDT|SHORT|LIVE_BITGET_CALIBRATED_120C|1.79|-1.79|-2.89|-4.68",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 91.3,
+      "entry": 0.1707036099952353,
+      "sl": 0.1737525262040935,
+      "tp1": 0.16765469378637707,
+      "tp2": 0.1657704635693027,
+      "tp3": 0.16272154736044447,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-31T03:32:19.679Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "VALID",
+        "score": 100,
+        "confidence": 100,
+        "reasons": [],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.39630900711243267,
+        "advMedian": 0.7926180142248653,
+        "advP80": 3.464839091397044,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "ATUSDT_SHORT_1798687039679",
+      "ts": 1798687039679,
+      "base": "ATUSDT",
+      "instId": "ATUSDT",
+      "action": "SHORT",
+      "fingerprint": "ATUSDT|SHORT|LIVE_BITGET_CALIBRATED_120C|0.75|-0.75|-1.21|-1.97",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 93.3,
+      "entry": 0.04586950376937391,
+      "sl": 0.04621386681554851,
+      "tp1": 0.04552514072319931,
+      "tp2": 0.04531232436066341,
+      "tp3": 0.04496796131448881,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-31T03:32:19.679Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "VALID",
+        "score": 100,
+        "confidence": 100,
+        "reasons": [],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.3027492503013854,
+        "advMedian": 0.6054985006027708,
+        "advP80": 1.6818791798886783,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "DIAUSDT_SHORT_1798687039679",
+      "ts": 1798687039679,
+      "base": "DIAUSDT",
+      "instId": "DIAUSDT",
+      "action": "SHORT",
+      "fingerprint": "DIAUSDT|SHORT|LIVE_BITGET_CALIBRATED_120C|1.41|-1.41|-2.28|-3.68",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 92.3,
+      "entry": 0.14430802746181817,
+      "sl": 0.14633785641629424,
+      "tp1": 0.1422781985073421,
+      "tp2": 0.1410237642134759,
+      "tp3": 0.13899393525899983,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-31T03:32:19.679Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "VALID",
+        "score": 100,
+        "confidence": 100,
+        "reasons": [],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.44931923486266373,
+        "advMedian": 0.8986384697253275,
+        "advP80": 3.3414552975021086,
+        "slMinK": 1.5
+      }
+    },
+    {
+      "id": "VTHOUSDT_LONG_1798687039679",
+      "ts": 1798687039679,
+      "base": "VTHOUSDT",
+      "instId": "VTHOUSDT",
+      "action": "LONG",
+      "fingerprint": "VTHOUSDT|LONG|LIVE_BITGET_CALIBRATED_120C|-1.37|1.37|2.22|3.60",
+      "setup": "LIVE_BITGET_CALIBRATED_120C",
+      "probability": 93.1,
+      "entry": 0.00039297411960744595,
+      "sl": 0.0003875741552513626,
+      "tp1": 0.0003983740839635293,
+      "tp2": 0.0004017112619355888,
+      "tp3": 0.0004071112262916721,
+      "rr": 1,
+      "leverage": 20,
+      "marginUsdt": 5,
+      "validUntil": "2026-12-31T03:32:19.679Z",
+      "ai": {
+        "provider": "Qwen3-local",
+        "model": "qwen3-0.6b",
+        "verdict": "VALID",
+        "score": 100,
+        "confidence": 100,
+        "reasons": [],
+        "riskFlags": []
+      },
+      "calibration": {
+        "samples": 114,
+        "entryK": 0.5281073349855399,
+        "advMedian": 1.0562146699710797,
+        "advP80": 3.0136832801025633,
+        "slMinK": 1.5
+      }
     }
   ],
   "closed": [
@@ -131537,7 +131677,7 @@
     "avgR": -0.13,
     "selfOptimizationThreshold": 90,
     "personalEdge": {
-      "generatedAt": "2026-12-30T22:35:56.389Z",
+      "generatedAt": "2026-12-31T03:16:09.444Z",
       "overall": {
         "samples": 120,
         "wins": 49,
